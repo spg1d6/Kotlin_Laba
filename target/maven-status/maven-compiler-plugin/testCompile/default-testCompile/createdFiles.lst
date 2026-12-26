@@ -1,0 +1,4 @@
+com\Dimonpog\Laba\service\UserServiceTest.class
+com\Dimonpog\Laba\LabaApplicationTests.class
+com\Dimonpog\Laba\service\BookServiceTest.class
+com\Dimonpog\Laba\controller\BookControllerIntegrationTest.class
